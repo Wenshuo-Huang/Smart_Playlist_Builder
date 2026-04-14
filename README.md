@@ -52,7 +52,7 @@ GENIUS_ACCESS_TOKEN=your_genius_access_token
 
 ### 4. Start the development server
 ```bash
-npm run dev
+npm run dev:all
 ```
 This will run the app locally on `http://localhost:5173`.
 
